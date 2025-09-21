@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table and Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 id="page-title">Student Grades</h1>
+
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Alex Johnson</td>
+      <td>WEB</td>
+      <td>A</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Michael Brown</td>
+      <td>Scenarist</td>
+      <td>B+</td>
+    </tr>
+    <tr>
+      <td>David Smith</td>
+      <td>Cinema</td>
+      <td>A-</td>
+    </tr>
+  </table>
+
+  <h2>Feedback Form</h2>
+  <form id="feedback-form">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" class="input-field"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" class="input-field"><br><br>
+
+    <label for="role">Role:</label><br>
+    <select id="role" class="input-field">
+      <option>Student</option>
+      <option>Teacher</option>
+      <option>Other</option>
+    </select><br><br>
+
+    <label>Do you like this page?</label><br>
+    <input type="radio" name="like" value="yes"> Yes
+    <input type="radio" name="like" value="no"> No<br><br>
+
+    <label for="comments">Comments:</label><br>
+    <textarea id="comments" class="input-field"></textarea><br><br>
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+</body>
+</html>
